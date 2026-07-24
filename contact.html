@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакт — Gastro Complex</title>
+<meta name="description" content="Резервирајте маса, контактирајте нè или погледнете ги најчестите прашања.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Скокни до содржина / Skip to content</a>
+
+<header class="site-header">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">GC</span>
+      <span class="brand-name">Gastro <em>Complex</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Главна навигација">
+      <a href="index.html" data-mk="Почетна" data-en="Home">Почетна</a>
+      <a href="about.html" data-mk="За нас" data-en="About">За нас</a>
+      <a href="services.html" data-mk="Услуги" data-en="Services">Услуги</a>
+      <a href="menu.html" data-mk="Мени" data-en="Menu">Мени</a>
+      <a href="gallery.html" data-mk="Галерија" data-en="Gallery">Галерија</a>
+      <a href="rooms.html" data-mk="Соби" data-en="Rooms">Соби</a>
+      <a href="contact.html" data-mk="Контакт" data-en="Contact">Контакт</a>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" data-search-toggle aria-label="Пребарај / Search">🔍</button>
+      <div class="lang-switch">
+        <button data-lang="mk">MK</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a href="contact.html#reserve" class="btn btn-primary btn-sm" data-mk="Резервирај" data-en="Reserve">Резервирај</a>
+      <button class="nav-toggle" aria-label="Отвори мени" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" aria-label="Мобилна навигација">
+  <a href="index.html" data-mk="Почетна" data-en="Home">Почетна</a>
+  <a href="about.html" data-mk="За нас" data-en="About">За нас</a>
+  <a href="services.html" data-mk="Услуги" data-en="Services">Услуги</a>
+  <a href="menu.html" data-mk="Мени" data-en="Menu">Мени</a>
+  <a href="gallery.html" data-mk="Галерија" data-en="Gallery">Галерија</a>
+      <a href="rooms.html" data-mk="Соби" data-en="Rooms">Соби</a>
+  <a href="contact.html" data-mk="Контакт" data-en="Contact">Контакт</a>
+  <a href="contact.html#reserve" class="btn btn-primary" data-mk="Резервирај маса" data-en="Reserve a table">Резервирај маса</a>
+</nav>
+
+<main id="main">
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html" data-mk="Почетна" data-en="Home">Почетна</a><span>/</span><span data-mk="Контакт" data-en="Contact">Контакт</span></div>
+      <div class="eyebrow" data-mk="Контакт" data-en="Contact">Контакт</div>
+      <h1 style="font-size:clamp(2rem,3vw + 1rem,3rem);" data-mk="Резервирајте маса или контактирајте нè" data-en="Reserve a table or get in touch">Резервирајте маса или контактирајте нè</h1>
+      <p class="lede" style="margin-top:14px;" data-mk="Ќе ви одговориме во рок од неколку часа." data-en="We'll get back to you within a few hours.">Ќе ви одговориме во рок од неколку часа.</p>
+    </div>
+  </div>
+
+  <section class="section" id="reserve">
+    <div class="container grid grid-2 split">
+      <div class="reveal">
+        <h2 style="margin-bottom:var(--sp-4);" data-mk="Резервација" data-en="Reservation">Резервација</h2>
+        <form class="form-grid" data-toast="reserveToast">
+          <div class="field">
+            <label for="rtype" data-mk="Тип на резервација" data-en="Reservation type">Тип на резервација</label>
+            <select id="rtype">
+              <option value="table" data-mk="Маса во ресторан" data-en="Restaurant table">Маса во ресторан</option>
+              <option value="room" data-mk="Соба / преноќување" data-en="Room / overnight stay">Соба / преноќување</option>
+              <option value="event" data-mk="Настан (свадба, прослава...)" data-en="Event (wedding, celebration...)">Настан (свадба, прослава...)</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="fname" data-mk="Име" data-en="First name">Име</label><input id="fname" required type="text" autocomplete="given-name"></div>
+            <div class="field"><label for="lname" data-mk="Презиме" data-en="Last name">Презиме</label><input id="lname" required type="text" autocomplete="family-name"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="rdate" data-mk="Датум" data-en="Date">Датум</label><input id="rdate" required type="date"></div>
+            <div class="field"><label for="rtime" data-mk="Време" data-en="Time">Време</label><input id="rtime" required type="time"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="rphone" data-mk="Телефон" data-en="Phone">Телефон</label><input id="rphone" required type="tel" autocomplete="tel"></div>
+            <div class="field">
+              <label for="rguests" data-mk="Број на лица" data-en="Guests">Број на лица</label>
+              <select id="rguests">
+                <option>1-2</option><option>3-4</option><option>5-8</option>
+                <option data-mk="8+ (настан)" data-en="8+ (event)">8+ (настан)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="rmsg" data-mk="Порака (опционално)" data-en="Message (optional)">Порака (опционално)</label><textarea id="rmsg" rows="3"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="justify-self:start;" data-mk="Испрати резервација" data-en="Send reservation">Испрати резервација</button>
+          <div class="toast" id="reserveToast" data-mk="✓ Резервацијата е испратена. Ќе ве контактираме наскоро." data-en="✓ Reservation sent. We'll contact you shortly."></div>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <h2 style="margin-bottom:var(--sp-4);" data-mk="Контакт информации" data-en="Contact information">Контакт информации</h2>
+        <ul class="contact-info">
+          <li><b data-mk="Адреса" data-en="Address">Адреса</b><span data-mk="ул. Пример бр. 123, Скопје" data-en="123 Example St, Skopje">ул. Пример бр. 123, Скопје</span></li>
+          <li><b data-mk="Телефон" data-en="Phone">Телефон</b><a href="tel:+38970123456">+389 70 123 456</a></li>
+          <li><b>Email</b><a href="mailto:info@gastrocomplex.mk">info@gastrocomplex.mk</a></li>
+          <li><b data-mk="Работно време" data-en="Working hours">Работно време</b><span data-mk="Пон–Нед: 10:00 – 24:00" data-en="Mon–Sun: 10:00 – 24:00">Пон–Нед: 10:00 – 24:00</span></li>
+        </ul>
+        <div class="map-frame">
+          <iframe loading="lazy" title="Локација на Gastro Complex" src="https://www.openstreetmap.org/export/embed.html?bbox=21.40%2C41.98%2C21.48%2C42.03&layer=mapnik&marker=42.0,21.44"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight surface-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow center" data-mk="Најчесто поставувани прашања" data-en="Frequently asked questions">Најчесто поставувани прашања</div>
+        <h2 data-mk="Имате прашање?" data-en="Have a question?">Имате прашање?</h2>
+      </div>
+      <div id="faqList" style="max-width:720px;margin:0 auto;"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand"><span class="brand-mark">GC</span><span class="brand-name" style="color:#fff;">Gastro <em>Complex</em></span></div>
+      <p data-mk="Место каде вкусот станува доживување. Ресторан, настани и одмор во срцето на природата." data-en="Where taste becomes an experience. Restaurant, events and retreat at the heart of nature.">Место каде вкусот станува доживување. Ресторан, настани и одмор во срцето на природата.</p>
+      <div class="social-row">
+        <button type="button" aria-label="Facebook">f</button>
+        <button type="button" aria-label="Instagram">◎</button>
+        <button type="button" aria-label="TikTok">♪</button>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5 data-mk="Навигација" data-en="Navigation">Навигација</h5>
+      <ul>
+        <li><a href="about.html" data-mk="За нас" data-en="About">За нас</a></li>
+        <li><a href="services.html" data-mk="Услуги" data-en="Services">Услуги</a></li>
+        <li><a href="menu.html" data-mk="Мени" data-en="Menu">Мени</a></li>
+        <li><a href="gallery.html" data-mk="Галерија" data-en="Gallery">Галерија</a></li>
+        <li><a href="rooms.html" data-mk="Соби" data-en="Rooms">Соби</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-mk="Информации" data-en="Information">Информации</h5>
+      <ul>
+        <li><a href="contact.html#faq" data-mk="Прашања" data-en="FAQ">Прашања</a></li>
+        <li><a href="contact.html#reserve" data-mk="Резервација" data-en="Reservation">Резервација</a></li>
+        <li><a href="services.html#gift" data-mk="Gift cards" data-en="Gift cards">Gift cards</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 data-mk="Контакт" data-en="Contact">Контакт</h5>
+      <ul>
+        <li><a href="tel:+38970123456">+389 70 123 456</a></li>
+        <li><a href="mailto:info@gastrocomplex.mk">info@gastrocomplex.mk</a></li>
+        <li><span data-mk="ул. Пример бр. 123, Скопје" data-en="123 Example St, Skopje">ул. Пример бр. 123, Скопје</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span id="year"></span> Gastro Complex. <span data-mk="Сите права задржани." data-en="All rights reserved.">Сите права задржани.</span></span>
+    <span data-mk="Изработено со љубов кон гостопримството" data-en="Made with love for hospitality">Изработено со љубов кон гостопримството</span>
+  </div>
+</footer>
+
+<div class="cookie-banner" id="cookieBanner">
+  <h4 data-mk="Ние користиме колачиња 🍪" data-en="We use cookies 🍪">Ние користиме колачиња 🍪</h4>
+  <p data-mk="Оваа веб-страница користи колачиња за најдобро корисничко искуство." data-en="This website uses cookies for the best user experience.">Оваа веб-страница користи колачиња за најдобро корисничко искуство.</p>
+  <div class="cookie-actions">
+    <button class="btn btn-primary btn-sm" data-cookie-action data-mk="Прифати" data-en="Accept">Прифати</button>
+    <button class="btn btn-secondary btn-sm" style="border-color:rgba(255,255,255,.3);color:#fff;" data-cookie-action data-mk="Одбиј" data-en="Decline">Одбиј</button>
+  </div>
+</div>
+
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-panel">
+    <div class="search-input-row">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" data-mk-placeholder="Пребарувај... (мени, соби, услуги)" data-en-placeholder="Search... (menu, rooms, services)" placeholder="Пребарувај... (мени, соби, услуги)">
+      <button class="search-close" id="searchClose" aria-label="Затвори">✕</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+    <div class="search-hint" data-mk="Притисни Esc за затворање" data-en="Press Esc to close">Притисни Esc за затворање</div>
+  </div>
+</div>
+<div class="nutri-overlay" id="nutriOverlay"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
